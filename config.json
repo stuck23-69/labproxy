@@ -1,0 +1,17 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_port": 8080,
+  "intercept_paths": ["/login", "/api/"],
+  "drop_hosts": ["blocked.lab"],
+  "replace_headers": [
+    {
+      "name": "X-LabProxy",
+      "value": "1"
+    }
+  ],
+  "ai_note": false,
+  "ollama_url": "http://127.0.0.1:11434/api/generate",
+  "ollama_model": "llama3.2",
+  "history_file": "labproxy_history.jsonl",
+  "max_body_chars": 4000
+}

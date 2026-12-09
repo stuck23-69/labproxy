@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+labproxy_history.jsonl
+*.log
+.DS_Store
